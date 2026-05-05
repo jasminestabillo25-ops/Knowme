@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KNOWME | Contact</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="Photo/logo.png" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+    <style>
+        .form-group { margin-bottom: 1.5rem; }
+        label { display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--primary-base); }
+        input, textarea { width: 100%; padding: 1rem; border: 2px solid #E2E8F0; border-radius: 10px; font-family: inherit; font-size: 1rem; transition: var(--transition); }
+        input:focus, textarea:focus { border-color: var(--accent-color); outline: none; box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1); }
+        textarea { height: 180px; resize: vertical; }
+        .contact-grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: 4rem; }
+        @media (max-width: 992px) { .contact-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">?<span>KNOWME</span></a>
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="mobile-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="skills.html" class="nav-link">Skills</a></li>
+                <li><a href="resume.html" class="nav-link">Resume</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="achievement.html" class="nav-link">Achievements</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section style=" margin-bottom: 2rem;">
+        <div class="contact-grid">
+            <div>
+                <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem;">Let's Initiate a Connection</h2>
+                <p style="margin-bottom: 2.5rem; font-size: 1.1rem;">Whether you have a technical question or a project proposal, I'm always open to discussing new opportunities.</p>
+                <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                    <div style="display: flex; gap: 1rem; align-items: center;">
+                        <div style="background: white; width: 50px; height: 50px; border-radius: 12px; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 10px rgba(0,0,0,0.05); color: var(--accent-color);"><img src="Photo/mail.png" alt="#" height="100%" width="100%"></div>
+                        <div><strong>Email</strong><p>Jasminestabillo25@gmail.com</p></div>
+                    </div>
+                    <div style="display: flex; gap: 1rem; align-items: center;">
+                        <div style="background: white; width: 50px; height: 50px; border-radius: 12px; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 10px rgba(0,0,0,0.05); color: var(--accent-color);"><img src="Photo/FB.png" alt="#" height="100%" width="100%"></div>
+                        <div><strong>Facebook</strong><p>Jasmin Estabillo</p></div>
+                    </div>
+                    <div style="display: flex; gap: 1rem; align-items: center;">
+                        <div style="background: white; width: 50px; height: 50px; border-radius: 12px; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 10px rgba(0,0,0,0.05); color: var(--accent-color);"><img src="Photo/ig.png" alt="#" height="100%" width="100%"></div>
+                        <div><strong>Instagram</strong><p>jsmnzxy_qt</p></div>
+                    </div>
+                    <div style="display: flex; gap: 1rem; align-items: center;">
+                        <div style="background: white; width: 50px; height: 50px; border-radius: 12px; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 10px rgba(0,0,0,0.05); color: var(--accent-color);"><img src="Photo/tiktok.png" alt="#" height="100%" width="100%"></div>
+                        <div><strong>Tiktok</strong><p>its.me_jazzy</p></div>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" placeholder="How can I assist you today?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Transmit Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer><p>&copy; 2026 IT Portfolio Website. Dedicated to Innovation.</p></footer>
+</body>
+</html>

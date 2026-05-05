@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KNOWME | Resume</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="Photo/logo.png" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+    <style>
+        .timeline { border-left: 3px solid #E2E8F0; padding-left: 2rem; margin-top: 2rem; }
+        .timeline-item { position: relative; margin-bottom: 3rem; }
+        .timeline-item::before { content: ''; position: absolute; left: calc(-2rem - 8.5px); top: 5px; width: 14px; height: 14px; border-radius: 50%; background: var(--accent-color); border: 3px solid white; }
+        .resume-top { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 4rem; border-bottom: 1px solid #E2E8F0; padding-bottom: 2rem; }
+        @media (max-width: 768px) { .resume-top { flex-direction: column; align-items: flex-start; gap: 1.5rem; } }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">?<span>KNOWME</span></a>
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="mobile-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="skills.html" class="nav-link">Skills</a></li>
+                <li><a href="resume.html" class="nav-link active">Resume</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="achievement.html" class="nav-link">Achievements</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section>
+        <div class="resume-top" style="margin-bottom: 8rem;">
+            <div>
+                <h2 style="font-size: 2.5rem;">Curriculum Vitae</h2>
+                <p>An evolving professional history of learning and contribution.</p>
+            </div>
+            <a href="#" class="btn btn-primary" style="margin: 0;"><i data-lucide="download" style="width: 18px; margin-right: 10px;"></i>Download PDF</a>
+        </div>
+
+        <div class="grid" style="grid-template-columns: 2fr 1fr;">
+            <div>
+                <h3 style="margin-bottom: 2rem; color: var(--accent-color);">Professional Experience</h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <h4 style="margin-bottom: 0.3rem;">D’Heights golf and country club</h4>
+                        <p style="color: var(--text-muted); font-weight: 500; margin-bottom: 0.8rem;">Caddie | 2024 - Present</p>
+                        <ul style="list-style: square; padding-left: 1.2rem;">
+                            <li>Providing accurate and timely information to individuals within the fairway to ensure smooth coordination and a positive experience.</li>
+                            <li>Operating golf carts safely and efficiently to transport guests while ensuring comfort and adherence to course guidelines.</li>
+                            <li>Providing attentive assistance to players, ensuring their needs are met and enhancing their overall experience.</li>
+                        </ul>
+                    </div>
+                    <div class="timeline-item">
+                        <h4 style="margin-bottom: 0.3rem;">RHU Health Center</h4>
+                        <p style="color: var(--text-muted); font-weight: 500; margin-bottom: 0.8rem;">Work immersion (Intern) | 2022</p>
+                        <ul style="list-style: square; padding-left: 1.2rem;">
+                            <li>Providing assistance to residents with their concerns and transactions within the barangay, ensuring efficient and courteous service.</li>
+                            <li>Efficiently handling and processing documents with accuracy, organization, and attention to detail.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar">
+                <div class="card" style="margin-bottom: 2rem;">
+                    <h3>Education</h3>
+                    <p style="margin-top: 1rem;"><strong>B.S. Office Administration</strong><br>Clark College of Science and Technology<br>Expected Graduation: 2028</p>
+                </div>
+        </div>
+    </section>
+
+    <footer><p>&copy; 2026 IT Portfolio Website. Dedicated to Innovation.</p></footer>
+</body>
+</html>

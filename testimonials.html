@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KNOWME | Testimonials</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="Photo/logo.png" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+    <style>
+        .testimonial-text { font-style: italic; font-size: 1.1rem; color: var(--text-main); margin-bottom: 2rem; position: relative; }
+        .testimonial-text::before { content: '"'; font-size: 4rem; position: absolute; top: -1.5rem; left: -1.5rem; color: #EEF2FF; z-index: -1; }
+        .author-box { display: flex; align-items: center; gap: 1rem; }
+        .avatar { width: 50px; height: 50px; border-radius: 50%; background: var(--accent-color); color: white; display: flex; align-items: center; justify-content: center; font-weight: 800; }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">?<span>KNOWME</span></a>
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="mobile-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="skills.html" class="nav-link">Skills</a></li>
+                <li><a href="resume.html" class="nav-link">Resume</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="achievement.html" class="nav-link">Achievements</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="testimonials.html" class="nav-link active">Testimonials</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+    </nav>
+
+    <section style="margin-bottom: 10rem;">
+        <div style="text-align: center; margin-bottom: 5rem;">
+            <h2>Kind Words</h2>
+            <p>Feedback from professors, mentors, and peers.</p>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <p class="testimonial-text">"Always goes above and beyond in group projects. His ability to explain complex technical concepts to non-technical stakeholders is rare for a student."</p>
+                <div class="author-box">
+                    <div class="avatar">KK</div>
+                    <div><strong>Kathlyn Kate allego</strong><br><span>Caddie</span></div>
+                </div>
+            </div>
+            <div class="card">
+                <p class="testimonial-text">"The automation script he wrote during his internship saved us over 10 hours of manual labor per week. A truly efficient problem solver."</p>
+                <div class="author-box">
+                    <div class="avatar">LB</div>
+                    <div><strong>Lyka Balagtas</strong><br><span>Caddie</span></div>
+                </div>
+            </div>
+            <div class="card">
+                <p class="testimonial-text">"Collaborated on a hackathon project. His leadership in the backend architecture was the reason we won the first prize."</p>
+                <div class="author-box">
+                    <div class="avatar">DG</div>
+                    <div><strong>Dexie Guevara</strong><br><span>Former ACT Student</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer><p>&copy; 2026 IT Portfolio Website. Dedicated to Innovation.</p></footer>
+</body>
+</html>
